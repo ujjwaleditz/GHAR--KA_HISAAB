@@ -1,0 +1,6 @@
+{
+  "name": "GHAR KA HISAAB",
+  "description": "Personal monthly expense calculator & budget tracker with secure local authentication and data storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
